@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p tic-tac-toe)",
+      "Bash(touch tic-tac-toe/index.html tic-tac-toe/style.css tic-tac-toe/script.js)"
+    ]
+  }
+}
